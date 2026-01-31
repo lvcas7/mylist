@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:YES
+#PLAYLIST:Minha Playlist Base 2026 - por lvcas
+
+# --- Premier League ---
+#EXTINF:-1 tvg-id="UEFA" tvg-name="Europe League" tvg-logo="" group-title="Esportes", Aston Villa x Salzburg
+https://vod-uefa-com.akamaized.net/2026/01/30/hdntl=exp=1769956039~acl=%2f*~data=hdntl~hmac=3b3699909c1ca96924c42b907e9a7a305e484c60b2a73e49c1b06b58a0f5ee12/12622070004_Aston_Villa_FC_vs_FC_Salzburg_4597a0-6.m3u8
